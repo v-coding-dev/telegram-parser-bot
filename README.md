@@ -29,7 +29,7 @@
 - AI-рерайт, суммаризация и адаптация постов под стиль вашего канала
 - Умный фильтр рекламы, дубликатов и стоп-слов
 - Премодерация черновиков и гибкое расписание автопостинга
-- Полный inline-интерфейс (RU / EN), тарифы и оплата через CryptoBot и Telegram Stars
+- Полный inline-интерфейс (RU / EN), настраиваемые тарифы и оплата через CryptoBot и Telegram Stars
 - Админ-панель, управление тарифами и статистика
 
 ### Заказать такого же бота или купить готовое решение
@@ -56,7 +56,7 @@ Automated Telegram channel & RSS feed parser with AI rewriting, ad filtering, pr
 - AI rewriting, summarization, and tone adaptation for your channel
 - Smart ad filter, deduplication, and stop-word rules
 - Draft pre-moderation queue and flexible autoposting schedules
-- Clean inline UI (RU / EN) with CryptoBot and Telegram Stars subscriptions
+- Clean inline UI (RU / EN), configurable plans, and CryptoBot or Telegram Stars payments
 - Admin panel, plan management, and analytics
 
 ### Order a Similar Bot or Buy Turnkey
